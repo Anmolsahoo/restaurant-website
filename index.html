@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Maison Doré — Luxury Fine Dining</title>
+<meta name="description" content="Maison Doré — a luxury fine dining experience. Reserve your table for an unforgettable evening of world-class cuisine." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/animation.css" />
+<link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">Maison<span>Doré</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="chefs.html">Chefs</a>
+      <a href="reservation.html">Reservation</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button class="icon-btn cart-btn" aria-label="Cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count">0</span></button>
+      <a href="reservation.html" class="btn btn-gold hide-sm">Book a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-slider" id="heroSlider">
+    <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1920&q=80')">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Welcome to Maison Doré</p>
+        <h1 class="reveal">A Taste of <span class="gold">Timeless Luxury</span></h1>
+        <p class="hero-sub reveal">Crafted by world-class chefs. Served in an atmosphere of pure elegance.</p>
+        <div class="hero-cta reveal">
+          <a href="reservation.html" class="btn btn-gold">Book a Table</a>
+          <a href="menu.html" class="btn btn-ghost">Explore Menu</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1920&q=80')">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Signature Cuisine</p>
+        <h1>Where Every Plate <span class="gold">Tells a Story</span></h1>
+        <p class="hero-sub">Modern techniques. Heritage recipes. Unforgettable flavors.</p>
+        <div class="hero-cta">
+          <a href="reservation.html" class="btn btn-gold">Reserve Now</a>
+          <a href="menu.html" class="btn btn-ghost">View Menu</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1920&q=80')">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">An Experience Beyond Dining</p>
+        <h1>Luxury, <span class="gold">Refined</span></h1>
+        <p class="hero-sub">Intimate ambience. Curated wines. Impeccable service.</p>
+        <div class="hero-cta">
+          <a href="reservation.html" class="btn btn-gold">Book a Table</a>
+          <a href="about.html" class="btn btn-ghost">Our Story</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-dots" id="heroDots"></div>
+  <a href="#welcome" class="scroll-indicator"><span></span></a>
+</section>
+
+<!-- ============ WELCOME ============ -->
+<section class="section welcome" id="welcome">
+  <div class="container welcome-grid">
+    <div class="welcome-images reveal">
+      <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="Restaurant interior" class="w-img-1" loading="lazy" />
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Signature dish" class="w-img-2" loading="lazy" />
+      <div class="experience-badge"><strong>25+</strong><span>Years of Excellence</span></div>
+    </div>
+    <div class="welcome-text reveal">
+      <p class="eyebrow gold">Our Story</p>
+      <h2 class="section-title">A Legacy of <span class="gold">Exquisite Flavors</span></h2>
+      <p>Since 1999, Maison Doré has redefined fine dining with a passion for craftsmanship, locally sourced ingredients, and recipes inspired by the world's most celebrated kitchens. Each visit is an invitation into a moment of timeless luxury.</p>
+      <ul class="check-list">
+        <li><i class="fa-solid fa-check"></i> Award-winning Michelin-trained chefs</li>
+        <li><i class="fa-solid fa-check"></i> Seasonal, locally sourced ingredients</li>
+        <li><i class="fa-solid fa-check"></i> Curated wine cellar with 300+ labels</li>
+      </ul>
+      <a href="about.html" class="btn btn-gold">Read More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section class="section dark categories">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow gold">Categories</p>
+      <h2 class="section-title">Featured <span class="gold">Cuisines</span></h2>
+    </div>
+    <div class="cat-grid">
+      <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80')"><div class="cat-overlay"></div><div class="cat-body"><i class="fa-solid fa-pizza-slice"></i><h3>Pizza</h3><span>24 Items</span></div></div>
+      <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80')"><div class="cat-overlay"></div><div class="cat-body"><i class="fa-solid fa-burger"></i><h3>Burger</h3><span>18 Items</span></div></div>
+      <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=800&q=80')"><div class="cat-overlay"></div><div class="cat-body"><i class="fa-solid fa-bowl-rice"></i><h3>Indian</h3><span>32 Items</span></div></div>
+      <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80')"><div class="cat-overlay"></div><div class="cat-body"><i class="fa-solid fa-shrimp"></i><h3>Chinese</h3><span>21 Items</span></div></div>
+      <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=800&q=80')"><div class="cat-overlay"></div><div class="cat-body"><i class="fa-solid fa-ice-cream"></i><h3>Dessert</h3><span>16 Items</span></div></div>
+      <div class="cat-card reveal" style="background-image:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80')"><div class="cat-overlay"></div><div class="cat-body"><i class="fa-solid fa-mug-hot"></i><h3>Coffee</h3><span>12 Items</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POPULAR DISHES ============ -->
+<section class="section popular">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow gold">Most Loved</p>
+      <h2 class="section-title">Our <span class="gold">Popular Dishes</span></h2>
+    </div>
+    <div class="dish-grid" id="popularGrid"></div>
+  </div>
+</section>
+
+<!-- ============ OFFER BANNER ============ -->
+<section class="offer-banner parallax" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1920&q=80')">
+  <div class="offer-overlay"></div>
+  <div class="container offer-content reveal">
+    <p class="eyebrow gold">Limited Time</p>
+    <h2>Weekend Special — <span class="gold">30% Off</span></h2>
+    <p>Indulge in a curated 5-course chef's tasting menu paired with premium wines.</p>
+    <div class="countdown" id="countdown">
+      <div><strong id="cdDays">00</strong><span>Days</span></div>
+      <div><strong id="cdHours">00</strong><span>Hours</span></div>
+      <div><strong id="cdMins">00</strong><span>Minutes</span></div>
+      <div><strong id="cdSecs">00</strong><span>Seconds</span></div>
+    </div>
+    <a href="reservation.html" class="btn btn-gold">Order Now</a>
+  </div>
+</section>
+
+<!-- ============ CHEFS ============ -->
+<section class="section dark chefs">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow gold">Master Chefs</p>
+      <h2 class="section-title">Meet Our <span class="gold">Culinary Artists</span></h2>
+    </div>
+    <div class="chef-grid">
+      <div class="chef-card reveal">
+        <div class="chef-img"><img src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?auto=format&fit=crop&w=600&q=80" alt="Chef Antoine" loading="lazy"/>
+          <div class="chef-social"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook"></i></a><a href="#"><i class="fa-brands fa-twitter"></i></a></div>
+        </div>
+        <h3>Antoine Laurent</h3><p>Executive Chef · 20 yrs</p>
+      </div>
+      <div class="chef-card reveal">
+        <div class="chef-img"><img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=600&q=80" alt="Chef Marco" loading="lazy"/>
+          <div class="chef-social"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook"></i></a><a href="#"><i class="fa-brands fa-twitter"></i></a></div>
+        </div>
+        <h3>Marco Romano</h3><p>Italian Cuisine · 15 yrs</p>
+      </div>
+      <div class="chef-card reveal">
+        <div class="chef-img"><img src="https://images.unsplash.com/photo-1607631568010-a87245c0daf8?auto=format&fit=crop&w=600&q=80" alt="Chef Aiko" loading="lazy"/>
+          <div class="chef-social"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook"></i></a><a href="#"><i class="fa-brands fa-twitter"></i></a></div>
+        </div>
+        <h3>Aiko Tanaka</h3><p>Pastry & Dessert · 12 yrs</p>
+      </div>
+      <div class="chef-card reveal">
+        <div class="chef-img"><img src="https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=600&q=80" alt="Chef Rohan" loading="lazy"/>
+          <div class="chef-social"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook"></i></a><a href="#"><i class="fa-brands fa-twitter"></i></a></div>
+        </div>
+        <h3>Rohan Mehra</h3><p>Indian Spice · 18 yrs</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow gold">Google Reviews</p>
+      <h2 class="section-title"><span class="gold">4.9</span> ★ from 2,500+ Guests</h2>
+      <p class="muted">Real reviews from real diners — verified on Google Business.</p>
+    </div>
+    <div class="review-slider" id="reviewSlider"></div>
+    <div class="center"><a href="#" class="btn btn-gold"><i class="fa-brands fa-google"></i> See All Reviews</a></div>
+  </div>
+</section>
+
+<!-- ============ WHY US ============ -->
+<section class="section dark why">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow gold">Why Choose Us</p>
+      <h2 class="section-title">Crafted with <span class="gold">Excellence</span></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><i class="fa-solid fa-leaf"></i><h3>Fresh Ingredients</h3><p>Locally sourced and organic daily.</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-hat-chef"></i><h3>Master Chefs</h3><p>Michelin-trained culinary artists.</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-truck-fast"></i><h3>Fast Delivery</h3><p>Hot meals at your door in 30 min.</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-heart"></i><h3>Healthy Food</h3><p>Balanced, nutritious, and delicious.</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-award"></i><h3>Best Quality</h3><p>Award-winning kitchen standards.</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-wine-glass"></i><h3>Curated Wines</h3><p>300+ premium wine labels.</p></div>
+    </div>
+    <div class="counter-row">
+      <div class="counter reveal"><strong data-target="2500">0</strong><span>Happy Guests</span></div>
+      <div class="counter reveal"><strong data-target="120">0</strong><span>Menu Items</span></div>
+      <div class="counter reveal"><strong data-target="25">0</strong><span>Years</span></div>
+      <div class="counter reveal"><strong data-target="40">0</strong><span>Awards</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVATION ============ -->
+<section class="section reservation-section" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1920&q=80')">
+  <div class="res-overlay"></div>
+  <div class="container res-wrap">
+    <div class="reservation-card reveal">
+      <p class="eyebrow gold">Reservation</p>
+      <h2 class="section-title">Book a <span class="gold">Table</span></h2>
+      <form id="reservationForm" class="res-form" novalidate>
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="tel" name="phone" placeholder="Phone Number" required />
+        </div>
+        <div class="form-row">
+          <input type="email" name="email" placeholder="Email" required />
+          <select name="guests" required>
+            <option value="">Guests</option>
+            <option>1 Person</option><option>2 People</option><option>3 People</option>
+            <option>4 People</option><option>5+ People</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <input type="date" name="date" required />
+          <input type="time" name="time" required />
+        </div>
+        <textarea name="message" placeholder="Special Requests"></textarea>
+        <button type="submit" class="btn btn-gold w-100">Book Now</button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow gold">Gallery</p>
+      <h2 class="section-title">A Glimpse <span class="gold">Inside</span></h2>
+    </div>
+    <div class="masonry">
+      <a href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80" class="m-item m-tall"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1600&q=80" class="m-item"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80" class="m-item m-wide"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1600&q=80" class="m-item"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=80" class="m-item m-tall"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1600&q=80" class="m-item"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INSTAGRAM ============ -->
+<section class="section dark insta">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow gold">@maisondore</p>
+      <h2 class="section-title">Follow Us on <span class="gold">Instagram</span></h2>
+    </div>
+    <div class="insta-grid">
+      <div class="insta-item"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=500&q=80" loading="lazy" alt=""/><div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+      <div class="insta-item"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=500&q=80" loading="lazy" alt=""/><div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+      <div class="insta-item"><img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=500&q=80" loading="lazy" alt=""/><div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+      <div class="insta-item"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=500&q=80" loading="lazy" alt=""/><div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+      <div class="insta-item"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&q=80" loading="lazy" alt=""/><div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+      <div class="insta-item"><img src="https://images.unsplash.com/photo-1432139509613-5c4255815697?auto=format&fit=crop&w=500&q=80" loading="lazy" alt=""/><div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="section newsletter">
+  <div class="container news-wrap reveal">
+    <h2 class="section-title">Join Our <span class="gold">Newsletter</span></h2>
+    <p class="muted">Exclusive offers, new menus, and chef stories — straight to your inbox.</p>
+    <form class="news-form" onsubmit="event.preventDefault(); this.querySelector('button').innerText='Subscribed ✓';">
+      <input type="email" placeholder="Your email address" required />
+      <button class="btn btn-gold" type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a href="index.html" class="logo">Maison<span>Doré</span></a>
+      <p class="muted">A luxury fine dining destination crafted for unforgettable moments.</p>
+      <div class="socials">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="f-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="chefs.html">Chefs</a></li>
+        <li><a href="reservation.html">Reservation</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Opening Hours</h4>
+      <ul class="f-links">
+        <li>Mon – Fri: 11:00 – 23:00</li>
+        <li>Saturday: 10:00 – 00:00</li>
+        <li>Sunday: 10:00 – 22:00</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul class="f-links">
+        <li><i class="fa-solid fa-location-dot gold"></i> 24 Royal Avenue, NYC</li>
+        <li><i class="fa-solid fa-phone gold"></i> +1 (212) 555-0199</li>
+        <li><i class="fa-solid fa-envelope gold"></i> hello@maisondore.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container"><p>© 2026 Maison Doré. All Rights Reserved.</p></div>
+  </div>
+</footer>
+
+<a href="#" class="back-top" id="backTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox"><span class="lb-close">&times;</span><img id="lbImg" alt=""/></div>
+
+<script src="js/script.js"></script>
+<script src="js/slider.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/reservation.js"></script>
+</body>
+</html>

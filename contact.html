@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Contact — Maison Doré</title>
+<meta name="description" content="Get in touch with Maison Doré — address, phone, email, and inquiries."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css"/><link rel="stylesheet" href="css/animation.css"/><link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+<header class="navbar" id="navbar"><div class="container nav-inner">
+  <a href="index.html" class="logo">Maison<span>Doré</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a><a href="chefs.html">Chefs</a><a href="reservation.html">Reservation</a><a href="contact.html" class="active">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button class="icon-btn cart-btn"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count">0</span></button>
+    <a href="reservation.html" class="btn btn-gold hide-sm">Book a Table</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+
+<section class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1920&q=80')">
+  <div class="container"><h1>Contact <span class="gold">Us</span></h1><p class="breadcrumb"><a href="index.html">Home</a> / Contact</p></div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+    <div class="contact-info-card reveal">
+      <h3 class="gold">Get in Touch</h3>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i><div><strong>Address</strong><span>24 Royal Avenue, NYC 10001</span></div></li>
+        <li><i class="fa-solid fa-phone"></i><div><strong>Phone</strong><span>+1 (212) 555-0199</span></div></li>
+        <li><i class="fa-solid fa-envelope"></i><div><strong>Email</strong><span>hello@maisondore.com</span></div></li>
+        <li><i class="fa-solid fa-clock"></i><div><strong>Hours</strong><span>Mon–Sun: 10:00 AM – 11:00 PM</span></div></li>
+      </ul>
+      <div class="socials" style="margin-top:24px">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="reservation-card" style="text-align:left">
+        <h3 class="gold" style="margin-bottom:24px">Send Us a Message</h3>
+        <form id="contactForm" class="res-form" novalidate>
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required/>
+            <input type="email" name="email" placeholder="Email" required/>
+          </div>
+          <div class="form-row">
+            <input type="tel" name="phone" placeholder="Phone" required/>
+            <input type="text" name="subject" placeholder="Subject"/>
+          </div>
+          <!-- hidden fields satisfy shared validator -->
+          <input type="hidden" name="guests" value="1 Person"/>
+          <input type="hidden" name="date" value="2026-01-01"/>
+          <input type="hidden" name="time" value="12:00"/>
+          <textarea name="message" placeholder="Your message..." required></textarea>
+          <button type="submit" class="btn btn-gold w-100">Send Message</button>
+          <p class="form-msg" id="contactMsg"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="map-wrap reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.110!2d-73.985!3d40.748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ0JzUyLjgiTiA3M8KwNTknMDYuMCJX!5e0!3m2!1sen!2sus!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="section dark">
+  <div class="container">
+    <div class="section-head reveal"><p class="eyebrow gold">FAQ</p><h2 class="section-title">Frequently Asked <span class="gold">Questions</span></h2></div>
+    <div class="faq">
+      <div class="faq-item"><button class="faq-q">Do I need a reservation? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Reservations are highly recommended, especially on weekends. Walk-ins are welcome based on availability.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Is there a dress code? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>We follow a smart-casual to formal dress code. Please avoid beachwear and athletic attire.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you accommodate dietary restrictions? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Yes — please mention any allergies or preferences when booking; our chefs will craft alternatives.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you offer private dining? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Absolutely. Our private rooms accommodate 8–40 guests. Contact us for menu and pricing.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Is parking available? <i class="fa-solid fa-plus"></i></button><div class="faq-a"><p>Complimentary valet service is provided every evening from 6:00 PM.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container footer-grid">
+  <div><a href="index.html" class="logo">Maison<span>Doré</span></a><p class="muted">A luxury fine dining destination.</p></div>
+  <div><h4>Quick Links</h4><ul class="f-links"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li></ul></div>
+  <div><h4>Hours</h4><ul class="f-links"><li>Mon–Sun: 10:00–23:00</li></ul></div>
+  <div><h4>Contact</h4><ul class="f-links"><li><i class="fa-solid fa-phone gold"></i> +1 (212) 555-0199</li></ul></div>
+</div><div class="footer-bottom"><div class="container"><p>© 2026 Maison Doré.</p></div></div></footer>
+<a href="#" class="back-top" id="backTop"><i class="fa-solid fa-arrow-up"></i></a>
+<script src="js/script.js"></script><script src="js/reservation.js"></script>
+</body></html>

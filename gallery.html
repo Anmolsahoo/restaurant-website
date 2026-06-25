@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gallery — Maison Doré</title>
+<meta name="description" content="A visual journey through our dishes, interiors, and events."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css"/><link rel="stylesheet" href="css/animation.css"/><link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+<header class="navbar" id="navbar"><div class="container nav-inner">
+  <a href="index.html" class="logo">Maison<span>Doré</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a>
+    <a href="gallery.html" class="active">Gallery</a><a href="chefs.html">Chefs</a><a href="reservation.html">Reservation</a><a href="contact.html">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button class="icon-btn cart-btn"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count">0</span></button>
+    <a href="reservation.html" class="btn btn-gold hide-sm">Book a Table</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+
+<section class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1920&q=80')">
+  <div class="container"><h1>Our <span class="gold">Gallery</span></h1><p class="breadcrumb"><a href="index.html">Home</a> / Gallery</p></div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="menu-filters reveal" style="justify-content:center;margin-bottom:40px">
+      <button class="filter-btn active" data-gallery-filter="all">All</button>
+      <button class="filter-btn" data-gallery-filter="food">Food</button>
+      <button class="filter-btn" data-gallery-filter="interior">Interior</button>
+      <button class="filter-btn" data-gallery-filter="events">Events</button>
+    </div>
+    <div class="masonry">
+      <a href="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1600&q=80" data-cat="interior" class="m-item m-tall"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1600&q=80" data-cat="food" class="m-item"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1600&q=80" data-cat="interior" class="m-item m-wide"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1600&q=80" data-cat="events" class="m-item"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1600&q=80" data-cat="food" class="m-item m-tall"><img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1600&q=80" data-cat="food" class="m-item"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1600&q=80" data-cat="interior" class="m-item"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=1600&q=80" data-cat="food" class="m-item m-tall"><img src="https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+      <a href="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=1600&q=80" data-cat="events" class="m-item"><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80" loading="lazy" alt=""/></a>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox"><span class="lb-close">&times;</span><img id="lbImg" alt=""/></div>
+
+<footer class="footer"><div class="container footer-grid">
+  <div><a href="index.html" class="logo">Maison<span>Doré</span></a><p class="muted">A luxury fine dining destination.</p></div>
+  <div><h4>Quick Links</h4><ul class="f-links"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li></ul></div>
+  <div><h4>Hours</h4><ul class="f-links"><li>Mon–Sun: 10:00–23:00</li></ul></div>
+  <div><h4>Contact</h4><ul class="f-links"><li><i class="fa-solid fa-phone gold"></i> +1 (212) 555-0199</li></ul></div>
+</div><div class="footer-bottom"><div class="container"><p>© 2026 Maison Doré.</p></div></div></footer>
+<a href="#" class="back-top" id="backTop"><i class="fa-solid fa-arrow-up"></i></a>
+<script src="js/script.js"></script>
+</body></html>

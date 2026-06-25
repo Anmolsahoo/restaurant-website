@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Menu — Maison Doré</title>
+<meta name="description" content="Explore our curated luxury menu — breakfast, lunch, dinner, desserts and drinks."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css"/><link rel="stylesheet" href="css/animation.css"/><link rel="stylesheet" href="css/responsive.css"/>
+</head>
+<body>
+<header class="navbar" id="navbar"><div class="container nav-inner">
+  <a href="index.html" class="logo">Maison<span>Doré</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="index.html">Home</a><a href="menu.html" class="active">Menu</a><a href="about.html">About</a>
+    <a href="gallery.html">Gallery</a><a href="chefs.html">Chefs</a><a href="reservation.html">Reservation</a><a href="contact.html">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+    <button class="icon-btn cart-btn"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count">0</span></button>
+    <a href="reservation.html" class="btn btn-gold hide-sm">Book a Table</a>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+
+<section class="page-banner" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1920&q=80')">
+  <div class="container"><h1>Our <span class="gold">Menu</span></h1><p class="breadcrumb"><a href="index.html">Home</a> / Menu</p></div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="menu-toolbar reveal">
+      <div class="menu-filters">
+        <button class="filter-btn active" data-menu-filter="all">All</button>
+        <button class="filter-btn" data-menu-filter="breakfast">Breakfast</button>
+        <button class="filter-btn" data-menu-filter="lunch">Lunch</button>
+        <button class="filter-btn" data-menu-filter="dinner">Dinner</button>
+        <button class="filter-btn" data-menu-filter="dessert">Dessert</button>
+        <button class="filter-btn" data-menu-filter="drinks">Drinks</button>
+      </div>
+      <div class="menu-search">
+        <input id="menuSearch" type="search" placeholder="Search dishes..."/>
+        <select id="menuSort">
+          <option value="">Sort by</option>
+          <option value="price-asc">Price: Low–High</option>
+          <option value="price-desc">Price: High–Low</option>
+          <option value="rating">Rating</option>
+        </select>
+      </div>
+    </div>
+    <div class="dish-grid" id="fullMenu"></div>
+  </div>
+</section>
+
+<footer class="footer"><div class="container footer-grid">
+  <div><a href="index.html" class="logo">Maison<span>Doré</span></a><p class="muted">A luxury fine dining destination.</p><div class="socials"><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook"></i></a><a href="#"><i class="fa-brands fa-twitter"></i></a></div></div>
+  <div><h4>Quick Links</h4><ul class="f-links"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="about.html">About</a></li><li><a href="chefs.html">Chefs</a></li></ul></div>
+  <div><h4>Hours</h4><ul class="f-links"><li>Mon – Fri: 11:00 – 23:00</li><li>Sat: 10:00 – 00:00</li><li>Sun: 10:00 – 22:00</li></ul></div>
+  <div><h4>Contact</h4><ul class="f-links"><li><i class="fa-solid fa-location-dot gold"></i> 24 Royal Ave, NYC</li><li><i class="fa-solid fa-phone gold"></i> +1 (212) 555-0199</li></ul></div>
+</div><div class="footer-bottom"><div class="container"><p>© 2026 Maison Doré.</p></div></div></footer>
+<a href="#" class="back-top" id="backTop"><i class="fa-solid fa-arrow-up"></i></a>
+<script src="js/script.js"></script><script src="js/menu.js"></script>
+</body></html>
